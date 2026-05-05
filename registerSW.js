@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/ASD-AddShiftDelete/sw.js', { scope: '/ASD-AddShiftDelete/' })})}
